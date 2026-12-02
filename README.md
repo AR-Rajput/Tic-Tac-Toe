@@ -2,6 +2,10 @@
 
 A classic two-player Tic Tac Toe game built using **HTML, CSS, and JavaScript**. Play against a friend on a 3×3 grid, take turns placing X and O, and be the first to align three marks horizontally, vertically, or diagonally to win!
 
+## 🚀 Live Demo
+
+https://tic-tac-toe-murex-nu-21.vercel.app
+
 ## ✨ Features
 
 - **Two-Player Gameplay:** Play with a friend on the same device.
@@ -36,10 +40,6 @@ Tic-Tac-Toe/
 ├── index.html
 └── style.css
 ```
-
-## 🚀 Live Demo
-
-[Play Tic Tac Toe](YOUR_DEPLOYED_WEBSITE_LINK)
 
 ## 💻 Run Locally
 

@@ -65,7 +65,7 @@ Tic-Tac-Toe/
 - Improve the user interface and mobile experience.
 
 ## 👨‍💻 Author
-
+Aditya Singh Rajput
 Developed as a frontend web development project to strengthen JavaScript fundamentals, DOM manipulation, event handling, and logical problem-solving skills.
 
 ---

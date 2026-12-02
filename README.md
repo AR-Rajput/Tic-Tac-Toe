@@ -66,6 +66,7 @@ Tic-Tac-Toe/
 
 ## 👨‍💻 Author
 Aditya Singh Rajput
+
 Developed as a frontend web development project to strengthen JavaScript fundamentals, DOM manipulation, event handling, and logical problem-solving skills.
 
 ---
